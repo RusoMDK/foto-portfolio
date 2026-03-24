@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📸 Luisma Visuals | Premium Editorial Portfolio Engine
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)
+![Motion](https://img.shields.io/badge/Motion-React-ff0055?style=for-the-badge&logo=framer)
 
-First, run the development server:
+> **"Eternizando momentos con intención artística."** > Una plataforma de portfolio cinematográfico de alto rendimiento diseñada específicamente para fotógrafos de bodas, quinces y eventos premium.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ La Propuesta de Valor
+
+Este no es un sitio web estático tradicional. Es un **Engine de Contenidos** diseñado con una estética editorial de revista de moda, enfocado en la conversión y en la experiencia de usuario inmersiva (_scrollytelling_).
+
+### 💎 Pilares del Proyecto
+
+- **Diseño Editorial de Lujo:** Layouts asimétricos, tipografías serif elegantes y espacios negativos calculados para elevar la marca personal del artista.
+- **Experiencia Inmersiva:** Uso avanzado de `Motion` para crear transiciones de parallax, zooms cinematográficos y líneas de tiempo dinámicas.
+- **Data-Driven Architecture:** Sistema centralizado de configuración (`config.ts`) que permite cambiar todo el contenido del sitio en segundos sin tocar la lógica de los componentes.
+- **Performance Radical:** Optimización agresiva de imágenes mediante `next/image`, logrando tiempos de carga instantáneos y una nitidez visual de cristal.
+
+---
+
+## 🛠️ Tech Stack (The Core)
+
+- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/) - Rendimiento y SEO de última generación.
+- **Lenguaje:** [TypeScript](https://www.typescriptlang.org/) - Código robusto, tipado y escalable.
+- **Estilos:** [Tailwind CSS](https://tailwindcss.com/) - Diseño responsivo y utilitario de alta velocidad.
+- **Animaciones:** [Motion for React](https://motion.dev/) - La librería estándar de oro para micro-interacciones premium.
+- **Iconografía:** [Lucide React](https://lucide.dev/) - Iconos vectoriales limpios y minimalistas.
+
+---
+
+## 🧠 Arquitectura de Datos (The Brain)
+
+El proyecto utiliza una arquitectura de **Configuración Centralizada**. Toda la información relevante se gestiona desde un único punto de verdad:
+
+```typescript
+// Localizado en src/data/config.ts
+export const siteConfig = {
+  owner: { ... },      // Información del perfil y bio
+  pages: {             // Contenido dinámico de las landings
+    bodas: { ... },
+    quinces: { ... },
+    cumpleanos: { ... }
+  }
+}
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
