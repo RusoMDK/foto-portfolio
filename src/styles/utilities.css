@@ -1,0 +1,74 @@
+@utility font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+@utility section-padding {
+  @apply py-20 md:py-28 xl:py-32;
+}
+
+@utility content-grid {
+  @apply mx-auto w-full max-w-[1440px] px-6 lg:px-10;
+}
+
+@utility glass-panel {
+  @apply rounded-[28px] border backdrop-blur-xl;
+  border-color: var(--border);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.055) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  box-shadow: var(--shadow-soft);
+}
+
+@utility glass-panel-strong {
+  @apply rounded-[32px] border backdrop-blur-xl;
+  border-color: var(--border-strong);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.075) 0%,
+    rgba(255, 255, 255, 0.035) 100%
+  );
+  box-shadow: var(--shadow-strong);
+}
+
+@utility soft-border {
+  border-color: var(--border);
+}
+
+@utility section-eyebrow {
+  @apply mb-4 text-[11px] font-semibold uppercase tracking-[0.34em] text-white/52;
+}
+
+@utility title-xl {
+  font-family: var(--font-display), Georgia, serif;
+  @apply text-5xl leading-none font-semibold md:text-7xl;
+}
+
+@utility title-lg {
+  font-family: var(--font-display), Georgia, serif;
+  @apply text-4xl leading-tight font-semibold md:text-5xl;
+}
+
+@utility body-lg {
+  @apply text-base leading-8 text-white/72 md:text-lg;
+}
+
+@utility body-md {
+  @apply text-sm leading-7 text-white/68 md:text-base;
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, #f6ead2 0%, #d7b572 45%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility luxury-hover {
+  @apply transition duration-500 ease-out hover:-translate-y-1 hover:scale-[1.01];
+}
+
+@utility motion-soft {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
