@@ -5,45 +5,101 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)
 ![Motion](https://img.shields.io/badge/Motion-React-ff0055?style=for-the-badge&logo=framer)
 
-> **"Eternizando momentos con intención artística."** > Una plataforma de portfolio cinematográfico de alto rendimiento diseñada específicamente para fotógrafos de bodas, quinces y eventos premium.
+> **"Eternizando momentos con intención artística."**
+> Una plataforma de portfolio cinematográfico de alto rendimiento diseñada específicamente para fotógrafos de bodas, quinces y eventos premium.
 
 ---
 
 ## ✨ La Propuesta de Valor
 
-Este no es un sitio web estático tradicional. Es un **Engine de Contenidos** diseñado con una estética editorial de revista de moda, enfocado en la conversión y en la experiencia de usuario inmersiva (_scrollytelling_).
+Este no es un sitio web estático tradicional. Es un **Engine de Contenidos** diseñado con una estética editorial de revista de moda, enfocado en la conversión y en la experiencia de usuario inmersiva mediante técnicas avanzadas de _scrollytelling_.
 
 ### 💎 Pilares del Proyecto
 
-- **Diseño Editorial de Lujo:** Layouts asimétricos, tipografías serif elegantes y espacios negativos calculados para elevar la marca personal del artista.
-- **Experiencia Inmersiva:** Uso avanzado de `Motion` para crear transiciones de parallax, zooms cinematográficos y líneas de tiempo dinámicas.
-- **Data-Driven Architecture:** Sistema centralizado de configuración (`config.ts`) que permite cambiar todo el contenido del sitio en segundos sin tocar la lógica de los componentes.
-- **Performance Radical:** Optimización agresiva de imágenes mediante `next/image`, logrando tiempos de carga instantáneos y una nitidez visual de cristal.
+- **Diseño Editorial de Lujo:** Layouts asimétricos, tipografías serif elegantes y espacios negativos calculados para elevar la percepción de marca.
+- **Experiencia Inmersiva:** Uso avanzado de `Motion` para transiciones de parallax, zooms cinematográficos y líneas de tiempo narrativas que guían al usuario.
+- **Data-Driven Architecture:** Sistema centralizado de configuración (`src/data/config.ts`) que permite cambiar todo el contenido del sitio (textos e imágenes) en segundos sin tocar la lógica de los componentes.
+- **Performance Radical:** Optimización agresiva de imágenes mediante el motor de Next.js, logrando nitidez máxima sin sacrificar la velocidad de carga.
 
 ---
 
 ## 🛠️ Tech Stack (The Core)
 
-- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/) - Rendimiento y SEO de última generación.
-- **Lenguaje:** [TypeScript](https://www.typescriptlang.org/) - Código robusto, tipado y escalable.
-- **Estilos:** [Tailwind CSS](https://tailwindcss.com/) - Diseño responsivo y utilitario de alta velocidad.
-- **Animaciones:** [Motion for React](https://motion.dev/) - La librería estándar de oro para micro-interacciones premium.
-- **Iconografía:** [Lucide React](https://lucide.dev/) - Iconos vectoriales limpios y minimalistas.
+- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/)
+- **Lenguaje:** [TypeScript](https://www.typescriptlang.org/)
+- **Estilos:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animaciones:** [Motion for React](https://motion.dev/)
+- **Iconografía:** [Lucide React](https://lucide.dev/)
 
 ---
 
 ## 🧠 Arquitectura de Datos (The Brain)
 
-El proyecto utiliza una arquitectura de **Configuración Centralizada**. Toda la información relevante se gestiona desde un único punto de verdad:
+El proyecto utiliza una arquitectura de **Configuración Centralizada**. Toda la información relevante se gestiona desde un único punto de verdad, facilitando la entrega de la web como un producto "llave en mano" para clientes:
 
 ```typescript
 // Localizado en src/data/config.ts
 export const siteConfig = {
-  owner: { ... },      // Información del perfil y bio
-  pages: {             // Contenido dinámico de las landings
-    bodas: { ... },
-    quinces: { ... },
-    cumpleanos: { ... }
+  owner: {
+    name: "Luisma",
+    role: "Director Creativo",
+    bio: "..."
+  },
+  pages: {
+    bodas: { hero: {...}, story: {...}, bento: {...} },
+    quinces: { hero: {...}, story: {...}, bento: {...} },
+    cumpleanos: { hero: {...}, story: {...}, bento: {...} }
   }
 }
 ```
+
+---
+
+## 📂 Estructura del Proyecto
+
+```text
+src/
+├── app/              # Rutas y Layouts (App Router)
+│   └── (site)/       # Grupo de rutas con layout compartido (Navbar/Footer)
+├── components/       # Componentes atómicos y por secciones
+│   ├── bodas/        # Secciones específicas de Bodas
+│   ├── quinces/      # Secciones específicas de Quinces
+│   ├── cumpleanos/   # Secciones específicas de Eventos
+│   ├── layout/       # Navbar, Footer y contenedores globales
+│   └── shared/       # Componentes reutilizables (CTA, Testimonials)
+├── data/             # El "Cerebro" de la aplicación (config.ts)
+├── lib/              # Utilidades, constantes y metadata
+└── styles/           # Configuraciones de Tailwind y CSS Global
+```
+
+---
+
+## 🚀 Instalación y Desarrollo
+
+1.  **Instalar dependencias:**
+
+    ```bash
+    pnpm install
+    ```
+
+2.  **Correr el servidor local:**
+
+    ```bash
+    pnpm dev
+    ```
+
+3.  **Build para producción:**
+    ```bash
+    pnpm build
+    ```
+
+---
+
+## ✉️ Contacto & Colaboración
+
+Desarrollado con intención artística por **Luis Ma**.  
+Si eres programador y quieres colaborar, o si eres fotógrafo y buscas una plataforma similar, no dudes en contactarme.
+
+---
+
+© 2026 Luisma Visuals · Diseñado para contar historias con luz.
